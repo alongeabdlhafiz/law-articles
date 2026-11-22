@@ -31,7 +31,7 @@ export default function SiteHeader() {
               alt="Femi Falana Chambers logo"
               width={44}
               height={44}
-              className="h-10 w-10 shrink-0 rounded-full sm:h-11 sm:w-11"
+              className="h-10 w-10 shrink-0 rounded-md sm:h-11 sm:w-11"
             />
             <span>
               <span className="block text-lg font-bold tracking-wide sm:text-xl">

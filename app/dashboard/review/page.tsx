@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
-import { reviewSubmission } from "./actions";
+import { deleteSubmission, reviewSubmission } from "./actions";
+import DeleteButton from "./delete-button";
 
 const statusStyles: Record<string, string> = {
   pending: "bg-yellow-100 text-yellow-800",
@@ -121,6 +122,11 @@ export default async function ReviewPage() {
                     Reject
                   </button>
                 </div>
+              </form>
+
+              <form action={deleteSubmission} className="mt-2">
+                <input type="hidden" name="id" value={s.id} />
+                <DeleteButton />
               </form>
             </li>
           ))}
