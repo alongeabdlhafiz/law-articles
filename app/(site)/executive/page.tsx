@@ -7,6 +7,64 @@ export const metadata: Metadata = {
     'Meet the Head of Chambers of Femi Falana Chambers, Faculty of Law, Olabisi Onabanjo University.',
 }
 
+type Member = {
+  photo: string
+  name: string
+  position: string
+  level?: string
+}
+
+const members: Member[] = [
+  {
+    photo: '/hussaini.webp',
+    name: 'Hussaini Muhammed',
+    position: 'Deputy Head of Chamber',
+    level: '400 Level',
+  },
+  {
+    photo: '/Aliya.webp',
+    name: 'Aliya Akinsanya Fadeke',
+    position: 'General Secretary',
+    level: '300 Level',
+  },
+  {
+    photo: '/eyitayo.webp',
+    name: 'Eyitayo Akinwande',
+    position: 'Head of Research',
+    level: '500 Level',
+  },
+  {
+    photo: '/Alagbe.webp',
+    name: 'Alagbe Daniel Marvelous',
+    position: 'Head of Publications and Publicity',
+    level: '300 Level',
+  },
+  {
+    photo: '/funke.webp',
+    name: 'Shobowale Funke Kanyinsola',
+    position: 'Director of Client Interview and Counselling Activities',
+    level: '400 Level',
+  },
+  {
+    photo: '/Happiness.webp',
+    name: 'Happiness Adegbite',
+    position: 'Director of Litigation and Mock Trial Activities',
+    level: '400 Level',
+  },
+  {
+    photo: '/tutuola.webp',
+    name: 'Tutuola Adedamola Marvel',
+    position: 'Director of Advocacy and Moot Court Activities',
+    level: '400 Level',
+  },
+  {
+    photo: '/victoria.webp',
+    name: 'Temiloluwa Victoria Oladejo',
+    position: 'Director of Training and Capacity Development',
+    level: '400 Level',
+  },
+]
+
 export default function ExecutivePage() {
   return (
     <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-12">
@@ -39,6 +97,27 @@ export default function ExecutivePage() {
             of Femi Falana Chambers.
           </p>
         </div>
+      </div>
+
+      <div className="mt-14 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        {members.map((member) => (
+          <div key={member.photo}>
+            <Image
+              src={member.photo}
+              alt={`${member.name}, ${member.position}`}
+              width={480}
+              height={600}
+              className="aspect-[4/5] h-auto w-full rounded-lg border-4 border-gold object-cover"
+            />
+            <h2 className="mt-4 text-lg font-bold">{member.name}</h2>
+            <p className="mt-1 text-sm font-semibold uppercase tracking-wide text-gold">
+              {member.position}
+            </p>
+            {member.level && (
+              <p className="mt-1 text-sm opacity-70">{member.level}</p>
+            )}
+          </div>
+        ))}
       </div>
     </main>
   )
