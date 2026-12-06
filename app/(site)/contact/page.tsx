@@ -20,6 +20,14 @@ export default function ContactPage() {
               mufutaurahmon913@gmail.com
             </a>
           </dd>
+          <dd className="mt-1 break-all">
+            <a
+              href="mailto:femifalanachambersoou27@gmail.com"
+              className="hover:underline"
+            >
+              femifalanachambersoou27@gmail.com
+            </a>
+          </dd>
         </div>
         <div>
           <dt className="text-sm font-semibold uppercase tracking-wide text-gold">
@@ -27,7 +35,7 @@ export default function ContactPage() {
           </dt>
           <dd className="mt-1">
             <a href="tel:+2347035373640" className="hover:underline">
-                            +234 703 537 3640
+              +234 703 537 3640
             </a>
           </dd>
         </div>

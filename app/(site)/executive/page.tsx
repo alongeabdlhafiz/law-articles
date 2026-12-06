@@ -91,11 +91,6 @@ export default function ExecutivePage() {
             Mufutau Rahmon Oluwaseun is a 500-level student of the Faculty of
             Law, Olabisi Onabanjo University.
           </p>
-          <p className="mt-4 leading-relaxed">
-            In recognition of his outstanding academic performance and
-            acknowledged excellence, he currently serves as the Head of Chambers
-            of Femi Falana Chambers.
-          </p>
         </div>
       </div>
 
