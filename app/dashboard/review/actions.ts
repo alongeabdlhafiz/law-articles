@@ -36,6 +36,7 @@ export async function reviewSubmission(formData: FormData) {
   revalidatePath("/dashboard/review");
   revalidatePath("/dashboard");
   revalidatePath("/community");
+  revalidatePath("/");
 }
 
 export async function deleteSubmission(formData: FormData) {
@@ -76,4 +77,5 @@ export async function deleteSubmission(formData: FormData) {
   revalidatePath("/dashboard/review");
   revalidatePath("/dashboard");
   revalidatePath("/community");
+  revalidatePath("/");
 }
