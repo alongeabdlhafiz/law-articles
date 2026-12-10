@@ -72,35 +72,71 @@ export default async function Home() {
   )
 
   return (
-    <main className="mx-auto max-w-3xl px-6 py-12">
-      <h1 className="text-3xl font-bold">Latest Articles</h1>
-      <ul className="mt-8 space-y-10">
-        {items.map((item) => (
-          <li key={item.key}>
-            {item.coverImage && (
-              <Link href={item.href}>
-                <Image
-                  src={urlFor(item.coverImage).width(800).height(450).url()}
-                  alt={item.coverImage.alt ?? item.title}
-                  width={800}
-                  height={450}
-                  className="mb-4 aspect-video w-full rounded-lg object-cover"
-                />
-              </Link>
-            )}
-            <h2 className="text-xl font-semibold">
-              <Link href={item.href} className="hover:underline">
-                {item.title}
-              </Link>
-            </h2>
-            {item.subtitle && <p className="opacity-70">{item.subtitle}</p>}
-            <p className="text-sm opacity-50">
-              {item.authorName}
-              {item.date ? ` · ${new Date(item.date).toLocaleDateString()}` : ''}
-            </p>
-          </li>
-        ))}
-      </ul>
-    </main>
+    <>
+      <section className="border-b-4 border-gold bg-navy text-white">
+        <div className="mx-auto max-w-3xl px-6 py-12 text-center sm:py-16">
+          <h1 className="text-3xl font-bold tracking-wide sm:text-4xl">
+            FEMI FALANA CHAMBERS
+          </h1>
+          <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-gold sm:text-base">
+            Faculty of Law, Olabisi Onabanjo University
+          </p>
+
+          <div className="mx-auto my-6 h-px w-24 bg-gold" />
+
+          <p className="text-lg font-semibold leading-relaxed">
+            Welcome to the Legal Publications Platform of Femi Falana Chambers.
+          </p>
+          <p className="mt-4 leading-relaxed text-white/90">
+            This platform provides an avenue for legal research, scholarly
+            contributions and intellectual engagement with contemporary legal
+            issues. It is dedicated to promoting legal scholarship, critical
+            thinking and the exchange of informed perspectives on developments
+            in law and society.
+          </p>
+          <p className="mt-4 leading-relaxed text-white/90">
+            Through articles, case commentaries and legal opinions, we seek to
+            encourage a strong culture of research and writing while providing
+            members with an opportunity to contribute meaningfully to legal
+            discourse.
+          </p>
+
+          <p className="mt-8 text-sm font-bold italic tracking-widest text-gold sm:text-base">
+            FOR KNOWLEDGE ADVOCACY AND JUSTICE
+          </p>
+        </div>
+      </section>
+
+      <main className="mx-auto max-w-3xl px-6 py-12">
+        <h2 className="text-3xl font-bold">Latest Articles</h2>
+        <ul className="mt-8 space-y-10">
+          {items.map((item) => (
+            <li key={item.key}>
+              {item.coverImage && (
+                <Link href={item.href}>
+                  <Image
+                    src={urlFor(item.coverImage).width(800).height(450).url()}
+                    alt={item.coverImage.alt ?? item.title}
+                    width={800}
+                    height={450}
+                    className="mb-4 aspect-video w-full rounded-lg object-cover"
+                  />
+                </Link>
+              )}
+              <h3 className="text-xl font-semibold">
+                <Link href={item.href} className="hover:underline">
+                  {item.title}
+                </Link>
+              </h3>
+              {item.subtitle && <p className="opacity-70">{item.subtitle}</p>}
+              <p className="text-sm opacity-50">
+                {item.authorName}
+                {item.date ? ` · ${new Date(item.date).toLocaleDateString()}` : ''}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </main>
+    </>
   )
 }
