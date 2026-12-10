@@ -24,7 +24,7 @@ export default function AboutPage() {
       <p className="mt-3 leading-relaxed">
         Are you a law student with something to say? Contributors write on topics
         such as constitutional law, criminal law, commercial law, human rights,
-        international law and legal technology.
+        international law and legal technology and so much more.
       </p>
       <ol className="mt-4 list-decimal space-y-2 pl-6">
         <li>Get in touch with us and tell us what you would like to write about.</li>
